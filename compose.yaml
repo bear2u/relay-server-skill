@@ -1,0 +1,12 @@
+services:
+  relay-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: relay-server
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18792:18792"
+    environment:
+      RELAY_HOST: "0.0.0.0"
+      RELAY_PORT: "18792"

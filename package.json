@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-relay-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js"
+  },
+  "dependencies": {
+    "fastify": "^5.6.1",
+    "ws": "^8.18.3"
+  }
+}

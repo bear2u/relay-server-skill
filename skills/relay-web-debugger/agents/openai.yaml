@@ -1,0 +1,4 @@
+interface:
+  display_name: "Relay Web Debugger"
+  short_description: "Debug attached Chrome tabs through a local relay"
+  default_prompt: "Use $relay-web-debugger to inspect and test the Chrome tab I attached through relay-app."
